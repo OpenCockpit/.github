@@ -28,8 +28,5 @@ Open Enigma2 plugin collection
 ## Tools
 - **[SkinForge](https://github.com/OpenCockpit/SkinForge)** — the next generation modular enigma2 skin design using YAML language and compiler
 
-## Concepts
-- **[enigma3](https://github.com/xcentaurix/enigma3)** — the next generation enigma2 operating-system
-
 ## Installation
 All plugins are installed from the [Cockpit-Feed](https://github.com/OpenCockpit/Cockpit-Feed) - see the individual repo's README for setup instructions.
