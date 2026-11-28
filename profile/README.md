@@ -6,7 +6,7 @@ Open Enigma2 plugin collection
 - **[PlutoTVCockpit](https://github.com/OpenCockpit/PlutoTVCockpit)** — Live-TV and VoD playback of Pluto TV streams
 - **[RakutenTVCockpit](https://github.com/OpenCockpit/RakutenTVCockpit)** — Live-TV playback of Rakuten TV streams.
 - **[SamsungTVCockpit](https://github.com/OpenCockpit/SamsungTVCockpit)** — Live-TV playback of Samsung TV Plus streams.
-- **[StreamProxyCockpit](https://github.com/OpenCockpit/StreamProxyCockpit)** — Playback/Recording proxy for PlutoTVCockpit, RakutenTVCockpit and SamsungTVCockpit that provides DVB-compliant stream recording. 
+- **[StreamProxyCockpit](https://github.com/OpenCockpit/StreamProxyCockpit)** — Playback/Recording proxy for PlutoTVCockpit, RakutenTVCockpit and SamsungTVCockpit that provides DVB-compliant stream playback and recording. 
 
 ## Multimedia
 - **[MediaCockpit](https://github.com/OpenCockpit/MediaCockpit)** — A Media-Center plugin for viewing and organizing photo collections, slideshows, and listening to music.
