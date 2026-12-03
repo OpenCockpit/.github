@@ -26,7 +26,7 @@ Open Enigma2 plugin collection
 - **[PowerCockpit](https://github.com/OpenCockpit/PowerCockpit)** — On power-off waits for completion of recordings (live/timeshift), media downloads, job executions before shutting down.
 
 ## Tools
-- **[SkinForge](https://github.com/OpenCockpit/SkinForge)** — the next generation modular enigma2 skin design using YAML language and compiler
+- **[SkinForge](https://github.com/OpenCockpit/SkinForge)** — the next generation modular enigma2 skin design using ZAML language and compiler
 
 ## Installation
 All plugins are installed from the [Cockpit-Feed](https://github.com/OpenCockpit/Cockpit-Feed) - see the individual repo's README for setup instructions.
