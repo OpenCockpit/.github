@@ -27,6 +27,7 @@ Open Enigma2 plugin collection
 
 ## Tools
 - **[SkinForge](https://github.com/OpenCockpit/SkinForge)** — the next generation modular enigma2 skin design using ZAML language and compiler
+- **[RegressionCockpit](https://github.com/OpenCockpit/RegressionCockpit)** — regression test package that tests basic functionality of cockpit series plugins.
 
 ## Installation
 All plugins are installed from the [Cockpit-Feed](https://github.com/OpenCockpit/Cockpit-Feed) - see the individual repo's README for setup instructions.
