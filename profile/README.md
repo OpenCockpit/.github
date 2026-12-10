@@ -26,7 +26,7 @@ Open Enigma2 plugin collection
 - **[PowerCockpit](https://github.com/OpenCockpit/PowerCockpit)** — On power-off waits for completion of recordings (live/timeshift), media downloads, job executions before shutting down.
 
 ## Tools
-- **[SkinMosaic](https://github.com/OpenCockpit/SkinMosaic)** — the next generation modular enigma2 skin design using ZAML language and compiler
+- **[SkinMosaic](https://github.com/OpenCockpit/SkinMosaic)** — the next generation modular enigma2 skin design using Mosaic language and compiler
 - **[RegressionCockpit](https://github.com/OpenCockpit/RegressionCockpit)** — regression test package that tests basic functionality of cockpit series plugins.
 
 ## Installation
