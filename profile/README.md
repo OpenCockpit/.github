@@ -17,8 +17,7 @@ Open Enigma2 plugin collection
 - **[TVMagazineCockpit](https://github.com/OpenCockpit/TVMagazineCockpit)** — German TV event info (magazine style).
 
 ## Skins
-- **[DisplaySkinCockpit](https://github.com/OpenCockpit/DisplaySkinCockpit)** — Display skin for 400(net 396) x 240 px displays.
-- **[MaterialSkinCockpit](https://github.com/OpenCockpit/MaterialSkinCockpit)** — Material OSD skin that follows Google's Material Design 3 concept.
+- **[DisplaySkinCockpit](https://github.com/OpenCockpit/DisplaySkinCockpit)** — Display skin for 400 (net 396) x 240 px displays.
 - **[CinemaSkinCockpit](https://github.com/OpenCockpit/CinemaSkinCockpit)** — Cinema style OSD skin following Google's Material Design 3 concept.
 
 ## Utils
