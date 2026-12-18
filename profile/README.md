@@ -18,7 +18,7 @@ Open Enigma2 plugin collection
 
 ## Skins
 - **[DisplaySkinCockpit](https://github.com/OpenCockpit/DisplaySkinCockpit)** — Display skin for 400 (net 396) x 240 px displays.
-- **[CinemaSkinCockpit](https://github.com/OpenCockpit/CinemaSkinCockpit)** — Concept study: Cinema style OSD skin following Google's Material Design 3 concept.
+<!-- **[CinemaSkinCockpit](https://github.com/OpenCockpit/CinemaSkinCockpit)** — Cinema style OSD skin following Google's Material Design 3 concept.-->
 - **[MaterialSkinCockpit](https://github.com/OpenCockpit/MaterialSkinCockpit)** — Material style OSD skin following Google's Material Design 3 concept.
 
 ## Utils
